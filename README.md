@@ -1,20 +1,58 @@
-# 이신혁 · 데이터 분석과 AI 실험
+<h1 align="center">이신혁</h1>
 
-Python으로 데이터 처리와 AI 시스템의 동작을 측정합니다. 같은 입력에서 한 가지 조건을 바꿔 보고, 그 차이가 결과를 어떻게 바꾸는지 기록합니다.
+<p align="center">
+  <strong>데이터 분석 · AI 시스템 · 컴퓨터 비전</strong>
+</p>
 
-## [VRAM Lab](https://github.com/ljk5998/vramlab) · 개인 프로젝트
+<p align="center">
+  AI 모델의 실행 시간과 메모리 사용량을 분석합니다.<br>
+  실험 과정과 측정값은 <a href="https://vramlab.com/"><strong>VRAM Lab</strong></a>에 기록합니다.
+</p>
 
-**데이터 1,000행을 읽으면 서버는 얼마나 보낼까?** WSL2에서 Hugging Face Datasets의 로딩 방식과 캐시 상태를 바꿔 가며 독립 Python 프로세스 60개로 실험했습니다. 같은 1,000행을 기본 설정으로 스트리밍했을 때, 로컬 서버가 전송을 마친 응답 본문은 CSV **5.25 MiB**, Parquet **36.02 MiB**였습니다. [실험 방법](https://vramlab.com/posts/hf-datasets-streaming-cache-wsl2/) · [측정값 60건](https://github.com/ljk5998/vramlab/blob/main/static/data/hf-streaming-20261002.csv)
+## 💻 Projects
 
-Qwen3-8B 추론 실험에서는 Windows 여유 메모리가 2 GiB 아래로 떨어져 측정을 중단했습니다. 사전 측정 6건과 본실험 유효 결과 0건을 구분해 기록했습니다. [중단 판단과 메모리 기록](https://vramlab.com/posts/qwen3-8b-context-wsl2-host-ram-stop/)
+| 프로젝트 | 맡은 일 |
+| --- | --- |
+| [**VRAM&nbsp;Lab**](https://github.com/ljk5998/vramlab)<br>개인 프로젝트 | [CSV와 Parquet의 전송량 비교](https://vramlab.com/posts/hf-datasets-streaming-cache-wsl2/) · [llama.cpp 추론 병목 분석](https://vramlab.com/posts/llama-cpp-mixed-kv-cache-rtx-5060-ti/) |
+| [**시흥 교통관제**](https://github.com/ljk5998/ljk5998/blob/main/cases/siheung-traffic.md)<br>팀 프로젝트 | 신호 운영안별 차량 통과 대수를 비교하는 [시뮬레이션과 테스트](https://github.com/ukj-luke/sisilji_traffic/commit/940649da3e55ed4a56b0a65b0458fe1a7db5b5c4) 구현 |
 
-## [시흥 교통관제 시제품](cases/siheung-traffic.md) · 팀 프로젝트
+<details>
+<summary><strong>실험 결과와 재현 자료</strong></summary>
 
-**차량 수가 같아도 신호 운영안의 우열이 바뀔까?** 저는 같은 차량 도착 기록으로 두 운영안을 비교하는 시뮬레이션과 테스트를 작성했습니다. 둔대교차로 관측 자료로 만든 모형에서 신호별로 통과를 허용하는 방향을 바꾸자, 자동 배분 방식의 시간당 평균 통과 대수 차이가 고정 신호 대비 **−179대에서 +476대**로 바뀌었습니다. [가정별 결과와 재현 방법](cases/siheung-traffic.md) · [내가 추가한 코드](https://github.com/ukj-luke/sisilji_traffic/commit/940649da3e55ed4a56b0a65b0458fe1a7db5b5c4)
+- **데이터 전송량** — Hugging Face Datasets의 기본 스트리밍 설정으로 같은 1,000행을 읽었을 때 로컬 서버가 전송을 마친 응답 본문은 CSV **5.25 MiB**, Parquet **36.02 MiB**였습니다. [전체 측정값 60건](https://github.com/ljk5998/vramlab/blob/main/static/data/hf-streaming-20261002.csv)
+- **메모리 한계** — Qwen3-8B 추론 중 Windows 여유 메모리가 2 GiB 아래로 떨어져 실험을 중단했습니다. [중단 기준과 메모리 기록](https://vramlab.com/posts/qwen3-8b-context-wsl2-host-ram-stop/)
+- **시흥 교통관제** — 같은 차량 도착 기록으로 고정 신호와 자동 배분 신호를 비교했습니다. 모형에서 신호별 통행 허용 방향만 바꾸자 시간당 평균 통과 대수 차이(자동 배분 − 고정)가 **−179대에서 +476대**로 바뀌었습니다. [네 가지 가정과 재현 방법](https://github.com/ljk5998/ljk5998/blob/main/cases/siheung-traffic.md)
 
-## 사용 기술
+</details>
 
-- **Python · Hugging Face Datasets · PyArrow**로 데이터 로딩과 전송량을 비교합니다.
-- **WSL2 · llama.cpp** 환경에서 호스트 메모리와 GPU 메모리를 추적합니다.
-- **unittest**로 교통 모형에서 차량 수가 보존되고 결과가 재현되는지 확인합니다.
-- **Hugo · GitHub Actions**로 VRAM Lab 실험 보고서를 발행합니다.
+## 🎓 Research
+
+- **AI Safety · 학부연구** — 여러 데이터셋에서 같은 텍스트 분류 모델을 평가하고 성능 차이를 분석했습니다.
+- **컴퓨터 비전 · 졸업작품** — CNN과 Transformer로 눈의 움직임을 분석하는 팀에서 영상 수집·선별·라벨링을 맡았습니다.
+
+## 🛠️ Tech Stack
+
+<p>
+  <strong>Data Processing</strong><br>
+  <img height="26" alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white">
+  <img height="26" alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&amp;logo=numpy&amp;logoColor=white">
+  <img height="26" alt="PyArrow" src="https://img.shields.io/badge/PyArrow-2E7574?style=for-the-badge&amp;logo=apachearrow&amp;logoColor=white">
+  <img height="26" alt="HF Datasets" src="https://img.shields.io/badge/HF%20Datasets-FFD21E?style=for-the-badge&amp;logo=huggingface&amp;logoColor=18181B">
+</p>
+
+<p>
+  <strong>Machine Learning &amp; Vision</strong><br>
+  <img height="26" alt="PyTorch" src="https://img.shields.io/badge/PyTorch-D44424?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white">
+  <img height="26" alt="Transformers" src="https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&amp;logo=huggingface&amp;logoColor=18181B">
+  <img height="26" alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-17628B?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=white">
+  <img height="26" alt="OpenCV" src="https://img.shields.io/badge/OpenCV-4E42CD?style=for-the-badge&amp;logo=opencv&amp;logoColor=white">
+</p>
+
+<p>
+  <strong>Inference &amp; Tools</strong><br>
+  <img height="26" alt="llama.cpp" src="https://img.shields.io/badge/llama.cpp-324156?style=for-the-badge">
+  <img height="26" alt="CUDA" src="https://img.shields.io/badge/CUDA-507700?style=for-the-badge&amp;logo=nvidia&amp;logoColor=white">
+  <img height="26" alt="WSL2" src="https://img.shields.io/badge/WSL2-373737?style=for-the-badge&amp;logo=linux&amp;logoColor=white">
+  <img height="26" alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-145FC8?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white">
+  <img height="26" alt="Hugo" src="https://img.shields.io/badge/Hugo-B50072?style=for-the-badge&amp;logo=hugo&amp;logoColor=white">
+</p>
