@@ -5,16 +5,27 @@
 </p>
 
 <p align="center">
-  AI 모델의 실행 시간과 메모리 사용량을 분석합니다.<br>
-  실험 과정과 측정값은 <a href="https://vramlab.com/"><strong>VRAM Lab</strong></a>에 기록합니다.
+  AI 추론 속도와 메모리 사용량을 측정합니다.<br>
+  실험 결과는 <a href="https://vramlab.com/"><strong>VRAM Lab</strong></a>에 공개합니다.
 </p>
 
 ## 💻 Projects
 
-| 프로젝트 | 맡은 일 |
-| --- | --- |
-| [**VRAM&nbsp;Lab**](https://github.com/ljk5998/vramlab)<br>개인 프로젝트 | [CSV와 Parquet의 전송량 비교](https://vramlab.com/posts/hf-datasets-streaming-cache-wsl2/) · [llama.cpp 추론 병목 분석](https://vramlab.com/posts/llama-cpp-mixed-kv-cache-rtx-5060-ti/) |
-| [**시흥 교통관제**](https://github.com/ljk5998/ljk5998/blob/main/cases/siheung-traffic.md)<br>팀 프로젝트 | 신호 운영안별 차량 통과 대수를 비교하는 [시뮬레이션과 테스트](https://github.com/ukj-luke/sisilji_traffic/commit/940649da3e55ed4a56b0a65b0458fe1a7db5b5c4) 구현 |
+<table>
+  <thead>
+    <tr><th width="112">프로젝트</th><th>맡은 일</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://github.com/ljk5998/vramlab"><strong>VRAM Lab</strong></a><br>개인 프로젝트</td>
+      <td><a href="https://vramlab.com/posts/hf-datasets-streaming-cache-wsl2/">포맷별 전송량 비교</a> · <a href="https://vramlab.com/posts/llama-cpp-mixed-kv-cache-rtx-5060-ti/">LLM 추론 병목 분석</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/ljk5998/ljk5998/blob/main/cases/siheung-traffic.md"><strong>시흥 교통관제</strong></a><br>팀 프로젝트</td>
+      <td>신호 운영안 비교용 <a href="https://github.com/ukj-luke/sisilji_traffic/commit/940649da3e55ed4a56b0a65b0458fe1a7db5b5c4">시뮬레이션과 테스트</a> 구현</td>
+    </tr>
+  </tbody>
+</table>
 
 <details>
 <summary><strong>실험 결과와 재현 자료</strong></summary>
