@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="628" height="442" viewBox="0 0 628 442" role="img" aria-labelledby="title desc">
+  <title id="title">둔대교차로 모형의 한 시간 평균 통과 대수</title>
+  <desc id="desc">가정 A에서 고정 5,451.45대와 자동 5,272.80대, 가정 B에서 고정 4,632.10대와 자동 5,107.90대입니다. 자동에서 고정을 빼면 A는 178.65대 감소, B는 475.80대 증가입니다. 같은 시각에 같은 차량이 도착하도록 한 20쌍의 평균입니다.</desc>
+  <style>
+    text {font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;font-variant-numeric:tabular-nums}
+    .tick {fill:#4f6578;font-size:17px}
+  </style>
+  <rect width="628" height="442" fill="#ffffff" rx="14"/>
+  <g font-size="20" fill="#162f47">
+    <text x="22" y="35" font-size="24" font-weight="700">한 시간 평균 통과 대수</text>
+    <text x="604" y="34" text-anchor="end" font-size="17" fill="#465d70">오전 8–9시 · 단위 대</text>
+    <path d="M44 87V383" stroke="#e1e8ed" stroke-dasharray="4 5"/>
+    <text class="tick" x="44" y="74" text-anchor="middle">4,500</text>
+    <path d="M174 87V383" stroke="#e1e8ed" stroke-dasharray="4 5"/>
+    <text class="tick" x="174" y="74" text-anchor="middle">4,750</text>
+    <path d="M304 87V383" stroke="#e1e8ed" stroke-dasharray="4 5"/>
+    <text class="tick" x="304" y="74" text-anchor="middle">5,000</text>
+    <path d="M434 87V383" stroke="#e1e8ed" stroke-dasharray="4 5"/>
+    <text class="tick" x="434" y="74" text-anchor="middle">5,250</text>
+    <path d="M564 87V383" stroke="#e1e8ed" stroke-dasharray="4 5"/>
+    <text class="tick" x="564" y="74" text-anchor="middle">5,500</text>
+    <path d="M22 232H606 M22 389H606" stroke="#cedbe3"/>
+  <g>
+    <rect x="22" y="98" rx="6" width="32" height="30" fill="#153857"/>
+    <text x="38" y="120" font-weight="700" text-anchor="middle" fill="#ffffff">A</text>
+    <text x="66" y="120" font-weight="700">기준 배정</text>
+    <text x="602" y="120" font-size="23" font-weight="700" text-anchor="end" fill="#b34429">−178.65대</text>
+    <path d="M24 175H600" stroke="#c4d2db" stroke-width="1.2"/>
+    <path d="M539 175H446" stroke="#b34429" stroke-linecap="round" stroke-width="6"/>
+    <circle cx="539" cy="175" r="8" fill="#fff" stroke="#244766" stroke-width="3.5"/>
+    <circle cx="446" cy="175" r="9" fill="#b34429"/>
+    <text x="539" y="157" text-anchor="end" font-weight="600">고정 5,451.45</text>
+    <text x="446" y="211" text-anchor="middle" font-weight="700" fill="#b34429">자동 5,272.80</text>
+  </g>
+  <g>
+    <rect x="22" y="254" rx="6" width="32" height="30" fill="#153857"/>
+    <text x="38" y="276" font-weight="700" text-anchor="middle" fill="#ffffff">B</text>
+    <text x="66" y="276" font-weight="700">허용 방향 교환</text>
+    <text x="602" y="276" font-size="23" font-weight="700" text-anchor="end" fill="#087466">+475.80대</text>
+    <path d="M24 331H600" stroke="#c4d2db" stroke-width="1.2"/>
+    <path d="M113 331H360" stroke="#087466" stroke-linecap="round" stroke-width="6"/>
+    <circle cx="113" cy="331" r="8" fill="#fff" stroke="#244766" stroke-width="3.5"/>
+    <circle cx="360" cy="331" r="9" fill="#087466"/>
+    <text x="113" y="313" text-anchor="middle" font-weight="600">고정 4,632.10</text>
+    <text x="360" y="367" text-anchor="middle" font-weight="700" fill="#087466">자동 5,107.90</text>
+  </g>
+    <text x="22" y="422" font-size="17" fill="#465d70">둔대교차로 모형 · 가정별 20쌍</text>
+    <text x="604" y="422" font-size="17" fill="#465d70" text-anchor="end">차이 = 자동 배분 − 고정 신호</text>
+  </g>
+</svg>
