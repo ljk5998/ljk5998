@@ -38,8 +38,8 @@
 
 ## 🎓 Research
 
-- **AI Safety · 학부연구** — 여러 데이터셋에서 같은 텍스트 분류 모델을 평가하고 성능 차이를 분석했습니다.
-- **컴퓨터 비전 · 졸업작품** — CNN과 Transformer로 눈의 움직임을 분석하는 팀에서 영상 수집·선별·라벨링을 맡았습니다.
+- [**AI Safety · 학부연구**](https://github.com/ljk5998/ljk5998/blob/main/cases/ai-safety.md) — 데이터셋이 바뀔 때 유해 텍스트 분류기의 판정 기준이 F1에 미치는 영향을 비교했습니다.
+- [**컴퓨터 비전 · 졸업작품**](https://github.com/ljk5998/ljk5998/blob/main/cases/vision.md) — CNN과 Transformer를 이용한 사위 선별 시제품에서 영상 수집·선별·라벨링을 맡았습니다.
 
 ## 🛠️ Tech Stack
 

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="704" height="304" viewBox="0 0 704 304" role="img" aria-labelledby="title desc">
+  <title id="title">점수는 그대로 두고 판정 기준만 바꾼 예</title>
+  <desc id="desc">여섯 개의 가상 점수 중 네 번째 글의 점수 0.42만 기준을 바꿀 때 판정이 달라진다.</desc>
+  <g font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, sans-serif">
+    <rect x="1" y="1" width="702" height="302" rx="16" fill="#F7FAFC" stroke="#D6E3E9" stroke-width="2"/>
+    <text x="26" y="42" font-size="24" font-weight="750" text-anchor="start" fill="#142D42">기준을 낮추면 어떤 글의 판정이 바뀔까?</text>
+    <text x="678" y="41" font-size="18" font-weight="600" text-anchor="end" fill="#485F70">가상 예시</text>
+    <text x="25" y="112" font-size="20" font-weight="700" text-anchor="start" fill="#485F70">유해 점수</text>
+    <text x="25" y="171" font-size="20" font-weight="700" text-anchor="start" fill="#485F70">고정 0.50</text>
+    <text x="25" y="232" font-size="20" font-weight="700" text-anchor="start" fill="#485F70">중앙값 0.38</text>
+    <text x="177" y="82" font-size="17" font-weight="600" text-anchor="middle" fill="#485F70">1번</text>
+    <text x="177" y="114" font-size="23" font-weight="730" text-anchor="middle" fill="#142D42">0.12</text>
+    <rect x="138" y="138" width="78" height="50" rx="7" fill="#E5ECF3" stroke="none" stroke-width="2"/>
+    <text x="177" y="171" font-size="21" font-weight="700" text-anchor="middle" fill="#485F70">일반</text>
+    <rect x="138" y="199" width="78" height="50" rx="7" fill="#E5ECF3" stroke="none" stroke-width="2"/>
+    <text x="177" y="232" font-size="21" font-weight="700" text-anchor="middle" fill="#485F70">일반</text>
+    <text x="268" y="82" font-size="17" font-weight="600" text-anchor="middle" fill="#485F70">2번</text>
+    <text x="268" y="114" font-size="23" font-weight="730" text-anchor="middle" fill="#142D42">0.23</text>
+    <rect x="229" y="138" width="78" height="50" rx="7" fill="#E5ECF3" stroke="none" stroke-width="2"/>
+    <text x="268" y="171" font-size="21" font-weight="700" text-anchor="middle" fill="#485F70">일반</text>
+    <rect x="229" y="199" width="78" height="50" rx="7" fill="#E5ECF3" stroke="none" stroke-width="2"/>
+    <text x="268" y="232" font-size="21" font-weight="700" text-anchor="middle" fill="#485F70">일반</text>
+    <text x="359" y="82" font-size="17" font-weight="600" text-anchor="middle" fill="#485F70">3번</text>
+    <text x="359" y="114" font-size="23" font-weight="730" text-anchor="middle" fill="#142D42">0.34</text>
+    <rect x="320" y="138" width="78" height="50" rx="7" fill="#E5ECF3" stroke="none" stroke-width="2"/>
+    <text x="359" y="171" font-size="21" font-weight="700" text-anchor="middle" fill="#485F70">일반</text>
+    <rect x="320" y="199" width="78" height="50" rx="7" fill="#E5ECF3" stroke="none" stroke-width="2"/>
+    <text x="359" y="232" font-size="21" font-weight="700" text-anchor="middle" fill="#485F70">일반</text>
+    <rect x="406" y="56" width="88" height="201" rx="11" fill="#FFF3DE" stroke="#D58628" stroke-width="2"/>
+    <text x="450" y="82" font-size="17" font-weight="600" text-anchor="middle" fill="#96410B">4번</text>
+    <text x="450" y="114" font-size="23" font-weight="730" text-anchor="middle" fill="#96410B">0.42</text>
+    <rect x="411" y="138" width="78" height="50" rx="7" fill="#E5ECF3" stroke="none" stroke-width="2"/>
+    <text x="450" y="171" font-size="21" font-weight="700" text-anchor="middle" fill="#485F70">일반</text>
+    <rect x="411" y="199" width="78" height="50" rx="7" fill="#006C63" stroke="none" stroke-width="2"/>
+    <text x="450" y="232" font-size="21" font-weight="700" text-anchor="middle" fill="#FFFFFF">유해</text>
+    <text x="541" y="82" font-size="17" font-weight="600" text-anchor="middle" fill="#485F70">5번</text>
+    <text x="541" y="114" font-size="23" font-weight="730" text-anchor="middle" fill="#142D42">0.67</text>
+    <rect x="502" y="138" width="78" height="50" rx="7" fill="#006C63" stroke="none" stroke-width="2"/>
+    <text x="541" y="171" font-size="21" font-weight="700" text-anchor="middle" fill="#FFFFFF">유해</text>
+    <rect x="502" y="199" width="78" height="50" rx="7" fill="#006C63" stroke="none" stroke-width="2"/>
+    <text x="541" y="232" font-size="21" font-weight="700" text-anchor="middle" fill="#FFFFFF">유해</text>
+    <text x="632" y="82" font-size="17" font-weight="600" text-anchor="middle" fill="#485F70">6번</text>
+    <text x="632" y="114" font-size="23" font-weight="730" text-anchor="middle" fill="#142D42">0.81</text>
+    <rect x="593" y="138" width="78" height="50" rx="7" fill="#006C63" stroke="none" stroke-width="2"/>
+    <text x="632" y="171" font-size="21" font-weight="700" text-anchor="middle" fill="#FFFFFF">유해</text>
+    <rect x="593" y="199" width="78" height="50" rx="7" fill="#006C63" stroke="none" stroke-width="2"/>
+    <text x="632" y="232" font-size="21" font-weight="700" text-anchor="middle" fill="#FFFFFF">유해</text>
+    <text x="352" y="283" font-size="20" font-weight="650" text-anchor="middle" fill="#96410B">4번 글만 ‘일반’에서 ‘유해’로 바뀝니다.</text>
+  </g>
+</svg>
