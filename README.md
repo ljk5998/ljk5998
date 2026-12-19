@@ -1,45 +1,37 @@
 <h1 align="center">이신혁</h1>
 
 <p align="center">
-  <strong>데이터 분석 · AI 시스템 · 컴퓨터 비전</strong>
+  <strong>AI 시스템 · 데이터 분석 · 컴퓨터 비전</strong>
 </p>
 
 <p align="center">
-  AI 추론 속도와 메모리 사용량을 측정합니다.<br>
-  실험 결과는 <a href="https://vramlab.com/"><strong>VRAM Lab</strong></a>에 공개합니다.
+  Python으로 AI 시스템의 성능을 측정하고 데이터를 분석합니다.<br>
+  입력 형식이나 평가 기준을 바꿔 결과가 달라지는 이유를 확인합니다.
 </p>
 
 ## 💻 Projects
 
-<table>
-  <thead>
-    <tr><th width="112">프로젝트</th><th>맡은 일</th></tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><a href="https://github.com/ljk5998/vramlab"><strong>VRAM Lab</strong></a><br>개인 프로젝트</td>
-      <td><a href="https://vramlab.com/posts/hf-datasets-streaming-cache-wsl2/">포맷별 전송량 비교</a> · <a href="https://vramlab.com/posts/llama-cpp-mixed-kv-cache-rtx-5060-ti/">LLM 추론 병목 분석</a></td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/ljk5998/ljk5998/blob/main/cases/siheung-traffic.md"><strong>시흥 교통관제</strong></a><br>팀 프로젝트</td>
-      <td>신호 운영안 비교용 <a href="https://github.com/ukj-luke/sisilji_traffic/commit/940649da3e55ed4a56b0a65b0458fe1a7db5b5c4">시뮬레이션과 테스트</a> 구현</td>
-    </tr>
-  </tbody>
-</table>
+### [VRAM Lab](https://github.com/ljk5998/vramlab) · 개인 프로젝트
 
-<details>
-<summary><strong>실험 결과와 재현 자료</strong></summary>
+**같은 1,000행을 읽으면 전송량도 같을까?**  
+WSL2에서 Hugging Face Datasets의 기본 스트리밍 설정으로 같은 1,000행을 읽었습니다. 로컬 서버가 전송을 마친 응답 본문은 CSV **5.25 MiB**, Parquet **36.02 MiB**였습니다.
 
-- **데이터 전송량** — Hugging Face Datasets의 기본 스트리밍 설정으로 같은 1,000행을 읽었을 때 로컬 서버가 전송을 마친 응답 본문은 CSV **5.25 MiB**, Parquet **36.02 MiB**였습니다. [전체 측정값 60건](https://github.com/ljk5998/vramlab/blob/main/static/data/hf-streaming-20261002.csv)
-- **메모리 한계** — Qwen3-8B 추론 중 Windows 여유 메모리가 2 GiB 아래로 떨어져 실험을 중단했습니다. [중단 기준과 메모리 기록](https://vramlab.com/posts/qwen3-8b-context-wsl2-host-ram-stop/)
-- **시흥 교통관제** — 같은 차량 도착 기록으로 고정 신호와 자동 배분 신호를 비교했습니다. 모형에서 신호별 통행 허용 방향만 바꾸자 시간당 평균 통과 대수 차이(자동 배분 − 고정)가 **−179대에서 +476대**로 바뀌었습니다. [네 가지 가정과 재현 방법](https://github.com/ljk5998/ljk5998/blob/main/cases/siheung-traffic.md)
+[실험 설계와 해석](https://vramlab.com/posts/hf-datasets-streaming-cache-wsl2/) · [측정표 60건](https://github.com/ljk5998/vramlab/blob/main/static/data/hf-streaming-20261002.csv) · [LLM 추론 병목 분석](https://vramlab.com/posts/llama-cpp-mixed-kv-cache-rtx-5060-ti/)
 
-</details>
+### [시흥 교통관제](https://github.com/ljk5998/ljk5998/blob/main/cases/siheung-traffic.md) · 팀 프로젝트
+
+**신호 시간을 자동으로 배분하면 더 많은 차가 통과할까?**  
+동일한 차량 도착 기록으로 두 신호 운영안을 비교하는 시뮬레이션과 테스트를 구현했습니다. 모형에서 자동 배분 방식의 시간당 평균 통과 대수는 고정 신호보다 **179대 적었지만**, 신호별 허용 방향만 바꾸자 **476대 많아졌습니다**.
+
+[네 가지 가정과 재현 방법](https://github.com/ljk5998/ljk5998/blob/main/cases/siheung-traffic.md#결과-재현) · [기여 커밋](https://github.com/ukj-luke/sisilji_traffic/commit/940649da3e55ed4a56b0a65b0458fe1a7db5b5c4)
 
 ## 🎓 Research
 
-- [**AI Safety · 학부연구**](https://github.com/ljk5998/ljk5998/blob/main/cases/ai-safety.md) — 데이터셋이 바뀔 때 유해 텍스트 분류기의 판정 기준이 F1에 미치는 영향을 비교했습니다.
-- [**컴퓨터 비전 · 졸업작품**](https://github.com/ljk5998/ljk5998/blob/main/cases/vision.md) — CNN과 Transformer를 이용한 사위 선별 시제품에서 영상 수집·선별·라벨링을 맡았습니다.
+**[차폐검사 영상으로 사위 선별하기](https://github.com/ljk5998/ljk5998/blob/main/cases/vision.md) · 컴퓨터 비전 졸업작품**  
+CNN과 Transformer를 결합한 팀 시제품에서 영상 수집·선별·라벨링·전처리를 맡았습니다. 참여자별 분류 라벨을 만들고 이미지 **300장**에 눈 영역의 경계를 직접 그렸습니다.
+
+**[유해 텍스트 분류기의 판정 기준 평가](https://github.com/ljk5998/ljk5998/blob/main/cases/ai-safety.md) · AI Safety 학부연구**  
+**48개 조건**에서 고정 기준(0.5)과 점수 중앙값을 비교했습니다. 중앙값을 쓸 때는 유해한 글이 절반이라고 가정했습니다. 한 데이터셋 조합에서는 중앙값을 쓰면 F1이 올랐지만, 학습용과 평가용 데이터를 맞바꾸자 F1이 낮아졌습니다.
 
 ## 🛠️ Tech Stack
 
